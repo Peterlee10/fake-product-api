@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#container{
+    background-color: white;
+    padding: 50px 40px;
+    font-family: "Open Sans", sans-serif;
+    
+}
+.productContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.productCard{
+    width: 400px;
+    height: auto;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 10px;
+    padding: 30px 25px;
+    margin-top: 15px;
+    background-color: white;
+}
+
+.imageDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.productImg{
+    width: 150px;
+    height: 200px;
+    margin: 20px 0px;  
+}
+.title{ 
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+    margin: 10px 0px;
+}
+.description{
+    font-size: 13px;
+    margin: 10px 0px;flex-direction: row;
+}
+.productDiv{
+     display: flex;
+    justify-content: space-between;
+    margin: 20px 0px;    
+}
+.price{
+    font-weight: 700;
+    font-size: 18px;
+}
+.quanity{
+    color: green;
+    font-size: 12px;
+    font-weight: 600;
+}
+.rating{
+    font-size: 13px;
+    margin: 20px 0px;
+    color: grey;
+}
+.btn{
+    background-color: sienna;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+@media (max-width : 768px) {
+    .productContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+
+    
+}
